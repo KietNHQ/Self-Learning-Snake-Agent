@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local configuration
+.env
+.env.shared
+
+# Project outputs
+models/**/*.pt
+models/**/*.pth
+data/sessions/**/*.jsonl
+data/sessions/**/*.csv
+data/behavior/**/*.npz
+data/behavior/**/*.h5
+data/metrics/**/*.csv
+data/metrics/**/*.jsonl
+screenshots/**/*.png
+screenshots/**/*.jpg
+screenshots/**/*.webp
+logs/**/*.log

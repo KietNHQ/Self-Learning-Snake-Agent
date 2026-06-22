@@ -1,0 +1,56 @@
+app:
+  safe_demo: true
+  random_seed: 42
+
+capture:
+  backend: auto
+  target_fps: 8
+  roi_size: 320
+  process_size: 128
+  queue_size: 1
+
+vision:
+  rays: 12
+  food_threshold: 0.65
+  danger_threshold: 0.55
+  morphology_kernel: 3
+
+control:
+  smoothing: 0.3
+  max_turn_degrees: 35
+  boost_enabled: false
+
+reward:
+  survival: 0.01
+  safer_direction: 0.05
+  food_progress: 0.10
+  growth: 0.20
+  danger: -0.10
+  critical_danger: -0.30
+  unnecessary_turn: -0.05
+  unnecessary_boost: -0.10
+  death: -10.0
+
+replay:
+  capacity: 15000
+  state_dtype: float16
+
+training:
+  batch_size: 32
+  gamma: 0.99
+  learning_rate: 0.0005
+  warmup_steps: 1000
+  target_update_steps: 1000
+  checkpoint_episodes: 50
+
+epsilon:
+  start: 1.0
+  end: 0.05
+  decay_steps: 50000
+
+network:
+  hidden_sizes: [64, 64]
+
+safety:
+  max_ram_mb: 2000
+  emergency_stop_corner: true
