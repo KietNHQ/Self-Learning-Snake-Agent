@@ -1,7 +1,11 @@
 import sys
+import os
 import argparse
 import logging
 from PySide6.QtWidgets import QApplication
+
+# Bootstrap: Add project root to sys.path to resolve 'src' imports
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.config import load_config
 from src.utils.logging import setup_logging
